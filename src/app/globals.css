@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 35 20% 98%;
+    --foreground: 30 10% 15%;
+    --card: 0 0% 100%;
+    --card-foreground: 30 10% 15%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 30 10% 15%;
+    --primary: 25 90% 48%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 35 15% 92%;
+    --secondary-foreground: 30 10% 15%;
+    --muted: 35 15% 95%;
+    --muted-foreground: 30 5% 45%;
+    --accent: 15 80% 55%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 30 15% 90%;
+    --input: 30 15% 90%;
+    --ring: 25 90% 48%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 30 10% 9%;
+    --foreground: 35 20% 98%;
+    --card: 30 10% 12%;
+    --card-foreground: 35 20% 98%;
+    --popover: 30 10% 12%;
+    --popover-foreground: 35 20% 98%;
+    --primary: 25 90% 48%;
+    --primary-foreground: 0 0% 9%;
+    --secondary: 30 10% 15%;
+    --secondary-foreground: 35 20% 98%;
+    --muted: 30 10% 15%;
+    --muted-foreground: 35 10% 55%;
+    --accent: 15 80% 55%;
+    --accent-foreground: 0 0% 9%;
+    --destructive: 0 62% 45%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 30 10% 15%;
+    --input: 30 10% 15%;
+    --ring: 25 90% 48%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer components {
+  .okonomiyaki-hero {
+    background: linear-gradient(135deg, 
+      hsl(25 90% 48% / 0.95) 0%, 
+      hsl(15 80% 55% / 0.9) 50%, 
+      hsl(35 70% 45% / 0.95) 100%);
+  }
+
+  .restaurant-card {
+    @apply bg-white rounded-2xl shadow-lg hover:shadow-2xl 
+           transition-all duration-300 overflow-hidden 
+           border border-orange-100/50;
+    backdrop-filter: blur(10px);
+  }
+
+  .restaurant-card:hover {
+    transform: translateY(-8px);
+  }
+}
